@@ -18,7 +18,7 @@
 2. เปิด Claude Code วาง URL ในแชต แล้วพิมพ์ต่อท้ายว่า "ช่วยติดตั้ง skill นี้ให้หน่อย" เช่น
 
 ```text
-https://github.com/OWNER/REPO.git ช่วยติดตั้ง skill นี้ให้หน่อย
+https://github.com/nopphasul-coder/ajap-gas-project-setup.git ช่วยติดตั้ง skill นี้ให้หน่อย
 ```
 
 3. Claude จะโคลน repository และคัดลอกโฟลเดอร์ `gas-project-setup` ไปไว้ที่ `~/.claude/skills/gas-project-setup/` (Windows: `C:\Users\ชื่อผู้ใช้\.claude\skills\gas-project-setup\`) กดอนุญาตเมื่อระบบถาม
